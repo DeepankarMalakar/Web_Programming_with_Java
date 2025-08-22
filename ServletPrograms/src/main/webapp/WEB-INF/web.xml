@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_5_0.xsd"
+         id="WebApp_ID" version="5.0">
+
+  <display-name>ServletPrograms</display-name>
+
+  <!-- ✅ Calculator Servlet -->
+  <servlet>
+    <servlet-name>CalculatorServlet</servlet-name>
+    <servlet-class>in.sp.backend.CalculatorServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>CalculatorServlet</servlet-name>
+    <url-pattern>/CalculatorServlet</url-pattern>
+</servlet-mapping>
+
+<!-- LoginServlet -->
+    <servlet>
+        <servlet-name>LoginServlet</servlet-name>
+        <servlet-class>in.sp.backend.LoginServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LoginServlet</servlet-name>
+        <url-pattern>/LoginServlet</url-pattern>
+    </servlet-mapping>
+
+    <!-- WelcomeServlet -->
+    <servlet>
+        <servlet-name>WelcomeServlet</servlet-name>
+        <servlet-class>in.sp.backend.WelcomeServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>WelcomeServlet</servlet-name>
+        <url-pattern>/WelcomeServlet</url-pattern>
+    </servlet-mapping>
+    
+    <!-- VisitCounterServlet -->
+    <servlet>
+       <servlet-name>VisitCounterServlet</servlet-name>
+       <servlet-class>in.sp.backend.VisitCounterServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+       <servlet-name>VisitCounterServlet</servlet-name>
+       <url-pattern>/VisitCounterServlet</url-pattern>
+    </servlet-mapping>
+    
+    <servlet>
+    <servlet-name>SessionDemoServlet</servlet-name>
+    <servlet-class>in.sp.backend.SessionDemoServlet</servlet-class>
+</servlet>
+
+ <!-- SessionServlet -->
+<servlet-mapping>
+    <servlet-name>SessionDemoServlet</servlet-name>
+    <url-pattern>/SessionDemoServlet</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>SessionDestroyServlet</servlet-name>
+    <servlet-class>in.sp.backend.SessionDestroyServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>SessionDestroyServlet</servlet-name>
+    <url-pattern>/SessionDestroyServlet</url-pattern>
+</servlet-mapping>
+    
+    <!-- UploadServlet -->
+    <servlet>
+    <servlet-name>UploadServlet</servlet-name>
+    <servlet-class>in.sp.backend.UploadServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>UploadServlet</servlet-name>
+    <url-pattern>/UploadServlet</url-pattern>
+</servlet-mapping>
+
+<!-- DownloadServlet -->
+<servlet>
+    <servlet-name>DownloadServlet</servlet-name>
+    <servlet-class>in.sp.backend.DownloadServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>DownloadServlet</servlet-name>
+    <url-pattern>/DownloadServlet</url-pattern>
+</servlet-mapping>
+
+<!-- DateTimeServlet -->
+<servlet>
+    <servlet-name>DateTimeServlet</servlet-name>
+    <servlet-class>in.sp.backend.DateTimeServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>DateTimeServlet</servlet-name>
+    <url-pattern>/DateTimeServlet</url-pattern>
+</servlet-mapping>
+
+<!-- HyperlinkServlet -->
+<servlet>
+    <servlet-name>HyperlinkServlet</servlet-name>
+    <servlet-class>in.sp.backend.HyperlinkServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>HyperlinkServlet</servlet-name>
+    <url-pattern>/HyperlinkServlet</url-pattern>
+</servlet-mapping>
+
+<!-- AutoRefreshServlet -->
+<servlet>
+    <servlet-name>AutoRefreshServlet</servlet-name>
+    <servlet-class>in.sp.backend.AutoRefreshServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>AutoRefreshServlet</servlet-name>
+    <url-pattern>/AutoRefreshServlet</url-pattern>
+</servlet-mapping>
+
+<!-- RegisterServlet -->
+<servlet>
+    <servlet-name>RegisterServlet</servlet-name>
+    <servlet-class>in.sp.backend.RegisterServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>RegisterServlet</servlet-name>
+    <url-pattern>/RegisterServlet</url-pattern>
+</servlet-mapping>
+
+
+    
+    
+</web-app>
